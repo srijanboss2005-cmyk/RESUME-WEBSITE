@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Do about opportunities, projects, or a conversation.">
+  <title>Resume Maker | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="Resume Maker home"><span class="brand-mark">R</span><span>Resume Maker<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="nav-links"><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-Data</a><a href="skills.html">Skills</a><a class="active" href="contact.html">Contact</a></div>
+    <a class="nav-cta" href="contact.html">Let's talk <span aria-hidden="true">↗</span></a>
+  </nav></header>
+  <main>
+    <section class="page-hero container reveal"><p class="eyebrow">GOOD THINGS START WITH A CONVERSATION</p><div class="page-heading-row"><div><h1>Have something<br><span class="accent-text">in mind?</span></h1><p class="page-lead">A role, a project, or just a hello — my inbox is open.</p></div><div class="contact-spark">✳</div></div></section>
+    <section class="section section-soft"><div class="container contact-layout">
+      <section class="contact-form-card card reveal"><div class="block-heading"><span class="section-icon icon-lilac">✉</span><div><p class="eyebrow">SEND A NOTE</p><h2>Let’s talk about it.</h2></div></div><p class="panel-intro">Fill in the details below and your email app will open with a ready-to-send message.</p>
+        <form id="contact-form" novalidate>
+          <div class="form-row"><div class="form-field"><label for="name">Your name <span>*</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Jordan Lee" required minlength="2"><small class="field-error" id="name-error"></small></div><div class="form-field"><label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><small class="field-error" id="email-error"></small></div></div>
+          <div class="form-field"><label for="subject">What’s this about? <span>*</span></label><input id="subject" name="subject" type="text" placeholder="A new opportunity, a project..." required minlength="3"><small class="field-error" id="subject-error"></small></div>
+          <div class="form-field"><label for="message">Your message <span>*</span></label><textarea id="message" name="message" rows="5" placeholder="Tell me a little about it..." required minlength="10"></textarea><small class="field-error" id="message-error"></small></div>
+          <div class="form-bottom"><button class="button button-primary" type="submit">Prepare email <span aria-hidden="true">↗</span></button><span class="form-note">All fields are required.</span></div><div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+      <aside class="contact-sidebar"><section class="contact-info-card card reveal"><p class="eyebrow">OTHER WAYS TO REACH ME</p><h2>Pick your favorite.</h2><a class="contact-method" href="mailto:do@example.com"><span class="contact-method-icon icon-lilac">✉</span><span><small>EMAIL</small><strong>do@example.com</strong></span><b>↗</b></a><a class="contact-method" href="tel:+15035550142"><span class="contact-method-icon icon-mint">◖</span><span><small>PHONE</small><strong>+1 (503) 555-0142</strong></span><b>↗</b></a><div class="contact-method"><span class="contact-method-icon icon-peach">⌖</span><span><small>LOCATION</small><strong>Portland, Oregon, USA</strong></span></div><div class="social-block"><p class="eyebrow">FIND ME ONLINE</p><div class="social-buttons"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">in</a><a href="https://github.com/" target="_blank" rel="noreferrer">gh</a><a href="mailto:do@example.com">@</a></div></div></section><div class="availability-card reveal"><span class="status-dot"></span><div><strong>Open to new opportunities</strong><p>Usually replies within 2 business days.</p></div><span class="availability-spark">✳</span></div></aside>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">R</span><span>Resume Maker<span class="brand-dot">.</span></span></a><p>Made with intention <span aria-hidden="true">✳</span></p><div class="footer-social"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a><a href="mailto:do@example.com">Email</a></div><small>© <span class="current-year"></span> Resume Maker</small></div></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/script.js"></script>
+</body>
+</html>

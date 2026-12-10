@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="620" viewBox="0 0 520 620" role="img" aria-labelledby="title description">
+  <title id="title">Profile photo placeholder</title>
+  <desc id="description">An abstract lavender portrait placeholder. Replace this file with your own profile photo.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0edff"/>
+      <stop offset="1" stop-color="#e5e0ff"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7567d9"/>
+      <stop offset="1" stop-color="#5545ba"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="620" fill="url(#background)"/>
+  <circle cx="414" cy="104" r="52" fill="#fff" opacity=".34"/>
+  <circle cx="100" cy="433" r="77" fill="#fff" opacity=".26"/>
+  <path d="M66 620c15-112 83-180 194-180s179 68 194 180" fill="url(#shirt)"/>
+  <path d="M186 383h148v85c-18 25-42 38-74 38s-56-13-74-38z" fill="#d79778"/>
+  <ellipse cx="260" cy="252" rx="120" ry="145" fill="#e8ad8d"/>
+  <path d="M139 249c-8-111 45-180 132-180 75 0 119 54 116 144-29-7-51-28-63-60-34 40-105 58-181 60l-4 36z" fill="#443649"/>
+  <path d="M142 245c-9 12-10 37-1 52 5 10 14 17 24 18l-5-67zM378 245c9 12 10 37 1 52-5 10-14 17-24 18l5-67z" fill="#e8ad8d"/>
+  <path d="M218 262h16M286 262h16" stroke="#483b43" stroke-width="8" stroke-linecap="round"/>
+  <path d="M237 322c15 12 31 12 46 0" fill="none" stroke="#a95e60" stroke-width="6" stroke-linecap="round"/>
+  <path d="M226 385l34 42 34-42" fill="#fff" opacity=".92"/>
+  <path d="M194 467l66 153h-66l-65-110zM326 467l-66 153h66l65-110z" fill="#fff" opacity=".12"/>
+  <g fill="#fff" opacity=".8"><path d="M420 331l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M100 178l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+</svg>
